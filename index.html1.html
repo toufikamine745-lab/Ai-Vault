@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>2026 AI Secrets Vault</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* Matrix-style background */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(0,255,170,0.06), transparent 40%),
+        repeating-linear-gradient(
+          90deg,
+          rgba(0,255,170,0.05) 0,
+          rgba(0,255,170,0.05) 1px,
+          transparent 1px,
+          transparent 40px
+        );
+      z-index: -1;
+    }
+
+    /* Glow effects */
+    .glow {
+      text-shadow:
+        0 0 8px rgba(0,255,170,0.6),
+        0 0 20px rgba(0,255,170,0.4);
+    }
+
+    .btn-glow {
+      box-shadow:
+        0 0 20px rgba(0,255,170,0.6),
+        0 0 40px rgba(0,255,170,0.4);
+    }
+
+    /* Falling particles */
+    .particle {
+      position: absolute;
+      width: 2px;
+      height: 40px;
+      background: rgba(0,255,170,0.25);
+      animation: fall linear infinite;
+    }
+
+    .p1 { left: 10%; animation-duration: 6s; }
+    .p2 { left: 30%; animation-duration: 8s; }
+    .p3 { left: 60%; animation-duration: 7s; }
+    .p4 { left: 80%; animation-duration: 9s; }
+
+    @keyframes fall {
+      from { transform: translateY(-120vh); }
+      to { transform: translateY(120vh); }
+    }
+  </style>
+</head>
+
+<body class="bg-black text-white min-h-screen flex items-center justify-center relative overflow-hidden">
+
+  <!-- Particles -->
+  <div class="absolute inset-0 overflow-hidden pointer-events-none">
+    <div class="particle p1"></div>
+    <div class="particle p2"></div>
+    <div class="particle p3"></div>
+    <div class="particle p4"></div>
+  </div>
+
+  <!-- Main Card -->
+  <div class="relative z-10 max-w-xl w-full mx-4 bg-black/70 border border-emerald-400/30 rounded-2xl p-8 backdrop-blur-md">
+
+    <h1 class="text-3xl md:text-4xl font-extrabold text-center glow mb-6">
+      2026 AI SECRETS VAULT
+    </h1>
+
+    <h2 class="text-xl md:text-2xl text-center font-semibold mb-6 text-emerald-300">
+      Unlock Exclusive AI Voice Cloners & Secret Prompts
+    </h2>
+
+    <ul class="space-y-3 text-base md:text-lg mb-8">
+      <li class="flex items-center gap-2">
+        <span class="text-emerald-400">✔</span> 100% Free Access
+      </li>
+      <li class="flex items-center gap-2">
+        <span class="text-emerald-400">✔</span> Latest 2026 Bypass Methods
+      </li>
+      <li class="flex items-center gap-2">
+        <span class="text-emerald-400">✔</span> Realistic Voice & Image Prompts
+      </li>
+    </ul>
+
+    <!-- CTA BUTTON -->
+    <a
+      href="https://lockedapp.space/cl/i/5nn3vk"
+      class="block text-center text-lg md:text-xl font-bold py-4 rounded-xl bg-emerald-400 text-black hover:scale-105 transition transform btn-glow"
+    >
+      🔓 UNLOCK ACCESS NOW
+    </a>
+
+  </div>
+
+  <!-- Live Activity Toast -->
+  <div class="fixed bottom-4 left-4 bg-black/80 border border-emerald-400/40 rounded-lg px-4 py-2 text-sm backdrop-blur-md animate-pulse">
+    🔔 User x99 just unlocked the vault
+  </div>
+
+</body>
+</html>
